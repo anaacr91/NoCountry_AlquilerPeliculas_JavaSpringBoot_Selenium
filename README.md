@@ -2,9 +2,7 @@
 
 Curso de Testing con Java, Spring Boot, JUnit 5, Mockito, Selenium Web Driver + Agile. 
 
-Con la profesora: Maria del Olmo. Linkedin: https://www.linkedin.com/in/maria-del-olmo-hernandez/
-
-Con Mentor invitado de Accenture: Ismael Gonzalez, linkedin: http://linkedin.com/in/ismael-gonzalez-garrido-2961a0111/
+No country Hackaton Octubre 2024- Diciembre 2024
 
 Proyecto Alquiler de películas.
 
