@@ -1,8 +1,6 @@
 # testing_g2_movies_24
 
-Curso de Testing con Java, Spring Boot, JUnit 5, Mockito, Selenium Web Driver + Agile. 
-
-No country Hackaton Octubre 2024- Diciembre 2024
+No country Hackaton Octubre 2024- Diciembre 2024-> con Java, Spring Boot, JUnit 5, Mockito, Selenium Web Driver + Agile. 
 
 Proyecto Alquiler de películas.
 
